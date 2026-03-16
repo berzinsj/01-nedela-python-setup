@@ -1,0 +1,17 @@
+SĀKT
+
+paņem maizi
+
+JA maize ir grauzdēta
+    tad turpini
+CITĀDI
+    grauzdē maizi
+BEIGAS JA
+
+uzsmērē sviestu
+
+pievieno piedevas
+
+saliec sviestmaizi
+
+BEIGAS

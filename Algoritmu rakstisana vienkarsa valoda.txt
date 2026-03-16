@@ -1,0 +1,48 @@
+Pieslēgšanās e-pastam
+
+Es atveru e-pasta lapu vai lietotni, ievadu savu e-pasta adresi un paroli. Ja dati ir pareizi, es tieku savā pastkastē un varu lasīt vēstules. Ja parole ir nepareiza, man tā jāievada vēlreiz.
+
+1. Algoritms (numurēti soļi):
+
+2. Atver interneta pārlūku vai e-pasta lietotni.
+
+3. Atver e-pasta mājaslapu.
+
+3. Ievadi savu e-pasta adresi.
+
+4. Ievadi savu paroli.
+
+5. Nospied pogu “Login / Sign in”.
+
+6. Pārbaudi vai dati ir pareizi.
+
+7. Ja dati ir pareizi → atveras e-pasta pastkaste.
+
+8. Ja dati ir nepareizi → ievadi paroli vēlreiz.
+
+9. Process beidzas, kad esi veiksmīgi pieslēdzies e-pastam.
+
+
+ Kafijas iegāde
+
+Es aizēju uz kafejnīcu vai veikalu, izvēlos kādu kafiju gribu, pasūtu to un samaksāju. Pēc tam saņemu savu kafiju un varu to dzert.
+
+1. Algoritms (numurēti soļi):
+
+2. Aizej uz kafejnīcu vai veikalu.
+
+3. Apskati kafijas piedāvājumu.
+
+4. Izvēlies kafijas veidu.
+
+5. Pieej pie pārdevēja vai kases.
+
+6. Pasūti izvēlēto kafiju.
+
+7. Samaksā par kafiju.
+
+8. Sagaidi, kamēr kafija tiek pagatavota.
+
+8. Saņem kafiju.
+
+9. Process beidzas, kad tu esi saņēmis kafiju.
